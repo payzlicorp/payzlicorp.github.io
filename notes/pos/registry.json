@@ -1,6 +1,5 @@
 {"Releases":[
-{"GitTag":"rls_68","Version":"15.6.0"}
-,{"GitTag":"rls_69","Version":"15.7.0"}
+{"GitTag":"rls_69","Version":"15.7.0"}
 ,{"GitTag":"rls_70","Version":"15.8.0"}
 ,{"GitTag":"rls_71","Version":"15.9.0"}
 ,{"GitTag":"rls_72","Version":"15.10.0"}
@@ -29,4 +28,5 @@
 ,{"GitTag":"rls_96","Version":"18.1.0"}
 ,{"GitTag":"rls_97","Version":"18.2.0"}
 ,{"GitTag":"rls_98","Version":"18.2.1"}
+,{"GitTag":"rls_99","Version":"18.2.2"}
 ]}
